@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/sign.js", "use": "@vercel/node" },
+    { "src": "index.html", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/api/sign", "dest": "api/sign.js" },
+    { "src": "/api/sign/report", "dest": "api/sign.js" },
+    { "src": "/(.*)", "dest": "index.html" }
+  ]
+}
