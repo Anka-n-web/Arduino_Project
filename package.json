@@ -1,0 +1,8 @@
+{
+  "name": "arduino-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "googleapis": "^134.0.0"
+  }
+}
